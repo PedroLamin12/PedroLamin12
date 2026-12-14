@@ -16,12 +16,17 @@ Tenho interesse em tecnologia, principalmente no desenvolvimento de software e n
 
 ### Projetos
 
-Alguns dos projetos que desenvolvi durante meus estudos estão disponíveis aqui nos repositórios.
+**[StudyFlow](https://github.com/PedroLamin12/StudyFlow)**
 
----
+Projeto de organização e produtividade desenvolvido para facilitar o gerenciamento de tarefas e estudos.
 
-*Aprendendo, construindo e evoluindo.*
+**[ETEC Belém Campus Compass](https://github.com/PedroLamin12/etec-belem-campus-compass)**
 
+Projeto acadêmico voltado à localização e orientação dentro da ETEC Parque Belém.
+
+**[Developer Portfolio](https://github.com/PedroLamin12/developer-portfolio)**
+
+Meu portfólio pessoal para apresentar projetos e trabalhos desenvolvidos.
 <!--
 **PedroLamin12/PedroLamin12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
